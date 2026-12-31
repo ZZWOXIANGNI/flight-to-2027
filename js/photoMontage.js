@@ -9,20 +9,19 @@
 // Pre-mounts & pre-decodes all <img> layers in DOM so switching photos has 0.0ms decode latency!
 
 const DEFAULT_PHOTO_URLS = [
-  './assets/photos/placeholder_01.svg',
-  './assets/photos/placeholder_02.svg',
-  './assets/photos/placeholder_03.svg',
-  './assets/photos/placeholder_04.svg',
-  './assets/photos/placeholder_05.svg',
-  './assets/photos/placeholder_06.svg',
-  './assets/photos/placeholder_07.svg',
-  './assets/photos/placeholder_08.svg',
-  './assets/photos/placeholder_09.svg',
-  './assets/photos/placeholder_10.svg',
-  './assets/photos/placeholder_11.svg',
-  './assets/photos/placeholder_12.svg',
+  "./assets/photos/01.jpg.jpg",
+  "./assets/photos/02.jpg.jpg",
+  "./assets/photos/03.jpg.jpg",
+  "./assets/photos/04.jpg.jpg",
+  "./assets/photos/05.jpg.jpg",
+  "./assets/photos/06.jpg.jpg",
+  "./assets/photos/07.jpg.jpg",
+  "./assets/photos/08.jpg.jpg",
+  "./assets/photos/09.jpg.jpg",
+  "./assets/photos/10.jpg.jpg",
+  "./assets/photos/11.jpg.jpg",
+  "./assets/photos/12.jpg.jpg"
 ];
-
 
 // Exact 125.85 BPM beat grid (`t(N) = 0.460 + N * 0.4766s`, verified against bgm.mp3 PCM & REF_CUTs!):
 // - Phase 1 (Beats 32..38, 2-beat groove = 0.953s): 15.71 (REF 15.77), 16.66, 17.62, 18.57 (REF 18.60)
